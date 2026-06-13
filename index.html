@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chic & Shine</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+    background:#e91e63;
+    padding:15px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav ul li{
+    margin:0 20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-style:italic;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:lemonchiffon;
+}
+
+/* HOME SECTION */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.35),
+    rgba(0,0,0,0.35)),
+    url("img/homeback.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h2{
+    font-size:25px;
+    font-family:cursive;
+}
+
+.hero-content h1{
+    font-size:45px;
+    color:moccasin;
+    margin:10px 0;
+}
+
+.hero-content p{
+    font-size:24px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:firebrick;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    margin:8px;
+}
+
+.btn:hover{
+    background:maroon;
+}
+
+/* POPULAR SERVICES */
+.services{
+    background:#fff5f7;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.services h2{
+    color:#444;
+    margin-bottom:30px;
+}
+
+.service-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.service{
+    background:rgb(224, 173, 106);
+    width:220px;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.service:hover{
+    transform:translateY(-10px);
+    background:palegoldenrod;
+}
+
+/* ABOUT HEADER */
+.about-hero{
+    background:pink;
+    text-align:center;
+    padding:50px;
+}
+
+.about-hero h1{
+    font-size:40px;
+}
+
+.about-hero p{
+    color:#e91e63;
+    margin-top:10px;
+    font-size:20px;
+}
+
+/* WELCOME */
+.welcome{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:50px;
+    flex-wrap:wrap;
+    background:#fff5f8;
+}
+
+.welcome img{
+    width:450px;
+    max-width:100%;
+    border-radius:10px;
+}
+
+.content{
+    width:45%;
+    min-width:300px;
+}
+
+.content h2{
+    color:#e91e63;
+    margin-bottom:15px;
+}
+
+.content ul{
+    color:palevioletred;
+    font-weight:bold;
+}
+
+.content p{
+    line-height:1.8;
+    margin-top:10px;
+}
+
+/* MISSION & VISION */
+.mission-vision{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.box{
+    width:40%;
+    min-width:280px;
+    background:#ffe6ee;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.box:hover{
+    background:#f89696;
+    color:white;
+}
+
+.box h2{
+    color:#e91e63;
+}
+
+/* WHY CHOOSE US */
+.choose{
+    text-align:center;
+    padding:50px;
+}
+
+.choose h2{
+    color:#e91e63;
+    margin-bottom:30px;
+}
+
+.choose-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.features{
+    width:70%;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.features div{
+    background:#ffe6ee;
+    padding:20px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.features div:hover{
+    background:#63232e;
+    color:white;
+}
+
+.choose-content img{
+    width:300px;
+    height:300px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* ACHIEVEMENTS */
+.achievement{
+    text-align:center;
+    padding:50px;
+    background:#fff5f8;
+}
+
+.achievement h2{
+    color:#e91e63;
+    margin-bottom:30px;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.stats h3{
+    color:#b45273;
+    font-size:35px;
+}
+
+footer{
+    background:palevioletred;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.welcome,
+.choose-content{
+    flex-direction:column;
+}
+
+.content,
+.features{
+    width:100%;
+}
+}
+/* SERVICE */
+       h1{
+            text-align:center;
+            color:#b10563;
+            margin:40px 0;
+            font-size:40px;
+        }
+
+        .services-container{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:25px;
+            padding-bottom:40px;
+        }
+
+        .service-card{
+            width:300px;
+            background:rgba(230,123,159,0.95);
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            text-align:center;
+            transition:0.3s;
+        }
+
+        .service-card:hover{
+            transform:translateY(-10px);
+            background:rgb(128,65,96);
+        }
+
+        .service-card h2{
+            color:papayawhip;
+            margin-bottom:10px;
+        }
+
+        .service-card p{
+            color:white;
+        }
+
+        .price{
+            font-size:22px;
+            font-weight:bold;
+            margin-top:10px;
+            color:#fff5e6;
+        }
+/* GALLERY */
+#gallery{
+    background-image:url("img/background.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+    padding:50px 0;
+}
+
+.gallery-header{
+    background:rgb(237, 79, 163);
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin:10px;
+}
+
+.gallery-header h1{
+    font-size:45px;
+    color: white;
+}
+
+.gallery-header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.gallery{
+    width:90%;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.item{
+    overflow:hidden;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    background:white;
+}
+
+.item img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.item video{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.item img:hover{
+    transform:scale(1.1);
+}
+
+.item h3{
+    background:#ff69b4;
+    color:white;
+    text-align:center;
+    padding:12px;
+}
+
+.large{
+    grid-column:span 2;
+}
+
+.quote{
+    text-align:center;
+    padding:40px;
+    color:#d63384;
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* CONTACT */
+
+.contact-section{
+    background:
+    linear-gradient(rgba(0,0,0,0.35),
+    rgba(0,0,0,0.35)),
+    url("img/contactbackimg.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    padding:60px 0;
+    color:white;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h1{
+    font-size:60px;
+    color:#F7D774;
+}
+
+.title p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.contact-wrapper{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.contact-box,
+.form-box{
+    width:500px;
+    padding:35px;
+
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+
+    border-radius:30px;
+    border:1px solid rgba(255,255,255,0.25);
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.4),
+    0 0 20px rgba(247,215,116,0.15);
+
+    transition:0.4s;
+}
+
+.contact-box:hover,
+.form-box:hover{
+    transform:translateY(-8px);
+}
+
+.contact-box h2,
+.form-box h2{
+    color:#F7D774;
+    margin-bottom:25px;
+}
+
+.info{
+    margin:18px 0;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.info i{
+    color:#F7D774;
+    margin-right:10px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+input:focus,
+textarea:focus{
+    outline:none;
+    box-shadow:0 0 15px #F7D774;
+}
+
+button{
+    width:100%;
+    background:linear-gradient(135deg,#d4af37,#f7d774);
+    color:black;
+    border:none;
+    padding:15px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:bold;
+}
+
+button:hover{
+    transform:translateY(-4px);
+}
+
+.social-icons{
+    text-align:center;
+    margin-top:30px;
+}
+
+.social-icons a{
+    color:white;
+    font-size:28px;
+    margin:0 12px;
+}
+
+.social-icons a:hover{
+    color:#F7D774;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:60px;
+    height:60px;
+    background:#25D366;
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:30px;
+    text-decoration:none;
+}
+
+.whatsapp:hover{
+    transform:scale(1.1);
+}
+
+@media(max-width:768px){
+
+.contact-box,
+.form-box{
+    width:100%;
+}
+
+.title h1{
+    font-size:40px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h2>Welcome to</h2>
+
+<h1>CHIC & SHINE</h1>
+
+<p>Where Beauty Meets Elegance</p>
+
+<a href="#about" class="btn">About Us</a>
+<a href="#contact" class="btn">Book Appointment</a>
+
+</div>
+
+</section>
+
+<!-- POPULAR SERVICES -->
+<section class="services">
+
+<h2>Our Popular Services</h2>
+
+<div class="service-container">
+
+<div class="service">
+<h3>Hair Styling</h3>
+<p>Professional hair care and styling.</p>
+</div>
+
+<div class="service">
+<h3>Skin Care</h3>
+<p>Facials and glowing skin treatments.</p>
+</div>
+
+<div class="service">
+<h3>Nails</h3>
+<p>Party, bridal and professional nails.</p>
+</div>
+
+<div class="service">
+<h3>Pedicure</h3>
+<p>Creative and trendy nail designs.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+<div class="about-hero">
+
+<h1>About Us</h1>
+
+<p>Beauty That Inspires Confidence ✨</p>
+
+</div>
+
+<section class="welcome">
+
+<div class="image">
+<img src="img/rec.jpeg" alt="Reception">
+</div>
+
+<div class="content">
+
+<h2>Welcome To Chic & Shine 💖</h2>
+
+<ul>
+<li>Your Beauty, Our Passion</li>
+</ul>
+
+<p>
+Our Beauty Parlour is a professional beauty and wellness
+destination dedicated to enhancing natural beauty.
+We offer hair styling, skincare treatments, facials,
+bridal makeup, manicure, pedicure and spa services.
+</p>
+
+</div>
+
+</section>
+
+<section class="mission-vision">
+
+<div class="box">
+<h2>🌸 Our Mission</h2>
+<p>
+Our mission is to enhance natural beauty and boost confidence
+by delivering high-quality beauty services.
+</p>
+</div>
+
+<div class="box">
+<h2>✨ Our Vision</h2>
+<p>
+Our vision is to become the most preferred beauty parlour
+by providing outstanding customer service.
+</p>
+</div>
+
+</section>
+
+<section class="choose">
+
+<h2>Why Choose Us? 💕</h2>
+
+<div class="choose-content">
+
+<div class="features">
+
+<div>👩‍🎨 Experienced Beauticians</div>
+<div>🌟 Premium Products</div>
+<div>💰 Affordable Prices</div>
+<div>🧼 Hygienic Environment</div>
+<div>💖 Personalized Treatments</div>
+<div>😊 Customer Satisfaction</div>
+
+</div>
+
+<img src="img/fac.jpeg" alt="Facial Service">
+
+</div>
+
+</section>
+
+<section class="achievement">
+
+<h2>🏆 Experience & Achievements</h2>
+
+<div class="stats">
+
+<div>
+<h3>10+</h3>
+<p>Years Experience</p>
+</div>
+
+<div>
+<h3>5000+</h3>
+<p>Happy Customers</p>
+</div>
+
+<div>
+<h3>15+</h3>
+<p>Awards Won</p>
+</div>
+
+<div>
+<h3>20+</h3>
+<p>Certified Staff</p>
+</div>
+
+</div>
+
+</section>
+
+</section>
+
+<footer>
+<h2>💖 Enhancing Beauty, Inspiring Confidence 💖</h2>
+</footer>
+
+<!-- SERVICE -->
+ <section id="services">
+
+<h1>✨ OUR SERVICES ✨</h1>
+
+<div class="services-container">
+
+    <div class="service-card">
+        <h2>🌸 Facial Treatment</h2>
+        <p>Skin Care & Hydra Facial</p>
+        <div class="price">₹1350</div>
+    </div>
+
+    <div class="service-card">
+        <h2>👰 Bridal Makeup</h2>
+        <p>Professional Bridal Makeup</p>
+        <div class="price">₹15000</div>
+    </div>
+
+    <div class="service-card">
+        <h2>💇 Hair Styling</h2>
+        <p>Hair Cut, Hair Wash & Styling</p>
+        <div class="price">₹700</div>
+    </div>
+
+    <div class="service-card">
+        <h2>💅 Manicure</h2>
+        <p>Hand Care & Nail Treatment</p>
+        <div class="price">₹600</div>
+    </div>
+
+    <div class="service-card">
+        <h2>🎨 Nail Art</h2>
+        <p>Creative Nail Designs</p>
+        <div class="price">₹1000</div>
+    </div>
+
+    <div class="service-card">
+        <h2>🦶 Pedicure</h2>
+        <p>Foot Care & Relaxation Treatment</p>
+        <div class="price">₹700</div>
+    </div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+
+<header class="gallery-header">
+    <h1>Chic & Shine Gallery</h1>
+    <p>Glow • Style • Confidence</p>
+</header>
+
+<div class="gallery">
+
+    <div class="item large">
+        <img src="img/bridel.jpeg">
+        <h3>👰 Bridal Makeup</h3>
+    </div>
+
+    <div class="item">
+        <img src="img/hair.jpeg">
+        <h3>💇 Hair Styling</h3>
+    </div>
+
+    <div class="item">
+        <img src="img/spa.jpeg">
+        <h3>🧖 Spa Therapy</h3>
+    </div>
+
+    <div class="item">
+        <video autoplay muted loop>
+            <source src="video/makeup.mp4" type="video/mp4">
+        </video>
+        <h3>💄 Makeup</h3>
+    </div>
+
+    <div class="item">
+        <img src="img/face.jpeg">
+        <h3>🌸 Facial Treatment</h3>
+    </div>
+
+    <div class="item">
+        <video autoplay muted loop>
+            <source src="video/nailvid.mp4" type="video/mp4">
+        </video>
+        <h3>💅 Nail Art</h3>
+    </div>
+
+    <div class="item large">
+        <video autoplay muted loop>
+            <source src="video/look.mp4" type="video/mp4">
+        </video>
+        <h3>✨ Final Look</h3>
+    </div>
+
+</div>
+
+<div class="quote">
+    ✨ Beauty Begins The Moment You Decide To Be Yourself ✨
+</div>
+<!--CONTACT-->
+<section id="contact" class="contact-section">
+
+<div class="container">
+
+<div class="title">
+<h1>CONTACT US</h1>
+
+<p>
+✨ We'd love to hear from you! Contact us for appointments,
+beauty services and beauty consultations. ✨
+</p>
+
+</div>
+
+<div class="contact-wrapper">
+
+<div class="contact-box">
+
+<h2>💖 Get In Touch</h2>
+
+<div class="info">
+<i class="fas fa-map-marker-alt"></i>
+Chic & Shine Beauty Parlour, Kakkalur
+</div>
+
+<div class="info">
+<i class="fas fa-phone"></i>
++91 8925615364
+</div>
+
+<div class="info">
+<i class="fas fa-envelope"></i>
+chicshine@gmail.com
+</div>
+
+<div class="info">
+<i class="fas fa-clock"></i>
+Mon - Sat : 9:00 AM - 8:00 PM
+</div>
+
+<div class="info">
+<i class="fas fa-spa"></i>
+Bridal Makeup & Hair Styling Available
+</div>
+
+</div>
+
+<div class="form-box">
+
+<h2>💌 Send Message</h2>
+
+<form>
+<input type="text" placeholder="👩 Your Name">
+<input type="email" placeholder="📧 Your Email">
+<input type="text" placeholder="📝 Subject">
+<textarea rows="6" placeholder="💬 Your Message"></textarea>
+
+<button type="submit">✨ Send Message</button>
+</form>
+
+</div>
+
+</div>
+
+</div>
+<a href="https://wa.me/918925615364" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<footer>
+💖 THANK YOU FOR VISITING CHIC & SHINE! ✨
+</footer>
+</section>
+</html>
+</body>
+</html>
